@@ -1,4 +1,4 @@
-# Lab 8: Python and PostgreSQL Interaction
+#  Python and PostgreSQL Interaction
 
 This project implements a simple Student Database Management System using Python and a PostgreSQL database running in Docker.
 
